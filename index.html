@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FCC Lab ESE</title>
+  <meta name="description" content="Foundations of Cloud Computing Lab Exam Preparation — Complete Linux, Networking, Git, and AWS practical solutions for Questions 1–28.">
+  <meta name="theme-color" content="#1765B1">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="FCC Lab ESE">
+  <meta property="og:description" content="Foundations of Cloud Computing Lab Exam Preparation — Complete Linux, Networking, Git, and AWS practical solutions (Questions 1–28).">
+  <meta property="og:type" content="website">
+
+  <!-- PWA & Icons -->
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="FCC ESE">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/app.js" defer></script>
+</head>
+<body>
+
+  <nav class="topbar" aria-label="Primary navigation">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <span class="topbar-logo" aria-hidden="true">FCC</span>
+        <span class="topbar-title">FCC Lab ESE</span>
+        <span id="active-question-badge" class="topbar-active-q" aria-live="polite">Q1</span>
+      </div>
+      <div class="topbar-actions">
+        <span id="offline-indicator" class="offline-badge" role="status" hidden>Offline</span>
+        <a href="#question-nav-section" class="btn btn-secondary">Questions</a>
+        <button id="install-btn" type="button" class="btn btn-primary" hidden>Install App</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="page-header-inner">
+      <h1>FCC Lab ESE</h1>
+      <p class="page-subtitle">Foundations of Cloud Computing Lab Exam Preparation</p>
+      <ul class="meta-strip">
+        <li class="meta-item"><strong>Total Questions:</strong> 28</li>
+        <li class="meta-item"><strong>Subject:</strong> Foundations of Cloud Computing</li>
+        <li class="meta-item"><strong>Topics:</strong> Linux, Networking, Git, AWS</li>
+      </ul>
+      <div id="install-hint" class="install-hint" hidden></div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="question-nav-section" class="nav-card" aria-label="Question navigation">
+      <div class="nav-card-header">
+        <h2>Jump to Question</h2>
+        <span class="nav-count">Q1 – Q28</span>
+      </div>
+      <div class="question-nav">
+        <a href="#q1">Q1</a>
+        <a href="#q2">Q2</a>
+        <a href="#q3">Q3</a>
+        <a href="#q4">Q4</a>
+        <a href="#q5">Q5</a>
+        <a href="#q6">Q6</a>
+        <a href="#q7">Q7</a>
+        <a href="#q8">Q8</a>
+        <a href="#q9">Q9</a>
+        <a href="#q10">Q10</a>
+        <a href="#q11">Q11</a>
+        <a href="#q12">Q12</a>
+        <a href="#q13">Q13</a>
+        <a href="#q14">Q14</a>
+        <a href="#q15">Q15</a>
+        <a href="#q16">Q16</a>
+        <a href="#q17">Q17</a>
+        <a href="#q18">Q18</a>
+        <a href="#q19">Q19</a>
+        <a href="#q20">Q20</a>
+        <a href="#q21">Q21</a>
+        <a href="#q22">Q22</a>
+        <a href="#q23">Q23</a>
+        <a href="#q24">Q24</a>
+        <a href="#q25">Q25</a>
+        <a href="#q26">Q26</a>
+        <a href="#q27">Q27</a>
+        <a href="#q28">Q28</a>
+      </div>
+    </section>
+
+    <section class="run-guide">
+      <h2>How to Use This Practical Guide</h2>
+      <ol>
+        <li>Find your required question.</li>
+        <li>Read the complete question and instructions.</li>
+        <li>Click the Copy Code button.</li>
+        <li>Paste the commands into your VS Code terminal or Linux terminal.</li>
+        <li>For AWS questions, follow the console navigation steps and execute the commands where specified.</li>
+      </ol>
+      <div class="note">
+        <strong>Important:</strong> Replace YOUR NAME, YOUR ROLL NUMBER, usernames, IP addresses, file paths and other placeholders with your actual details.
+      </div>
+      <h3>Run this HTML file from VS Code terminal</h3>
+      <pre>start .\index.html</pre>
+      <p>This command is for Windows PowerShell. It opens the HTML file in your default browser. On Linux use <code>xdg-open index.html</code>; on macOS use <code>open index.html</code>.</p>
+    </section>
+
+    <!-- QUESTION 1 -->
+    <section class="question">
+      <h2 id="q1"><span class="question-number">Question 1.</span> Student Directory and File Management</h2>
+      <p>Create Student_Record, create three files, write student details, copy, rename, list and delete files.</p>
+      <pre><code>mkdir Student_Record
+cd Student_Record
+
+touch student1.txt student2.txt student3.txt
+
+echo "Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER" &gt; student1.txt
+
+cp student1.txt backup.txt
+mv student2.txt record.txt
+
+ls -l
+
+rm student3.txt
+
+ls -l</code></pre>
+    </section>
+
+    <!-- QUESTION 2 -->
+    <section class="question">
+      <h2 id="q2"><span class="question-number">Question 2.</span> Directory Creation and Organisation</h2>
+      <p>Create Linux_Project with Documents, Images and Assignments. Create two documents, write content, copy a file and display the directory structure.</p>
+      <pre><code>mkdir Linux_Project
+cd Linux_Project
+
+mkdir Documents Images Assignments
+
+touch Documents/notes.txt
+touch Documents/details.txt
+
+echo "This is my Linux project." &gt; Documents/notes.txt
+
+cp Documents/notes.txt Assignments/
+
+pwd
+ls -R
+
+cd ..</code></pre>
+    </section>
+
+    <!-- QUESTION 3 -->
+    <section class="question">
+      <h2 id="q3"><span class="question-number">Question 3.</span> User and System Information</h2>
+      <p>Display username, user ID, hostname, logged-in users, OS details, kernel version, date, time and uptime.</p>
+      <pre><code>whoami
+id
+hostname
+who
+uname -a
+cat /etc/os-release
+uname -r
+date
+uptime</code></pre>
+    </section>
+
+    <!-- QUESTION 4 -->
+    <section class="question">
+      <h2 id="q4"><span class="question-number">Question 4.</span> File Operations and Directory Removal</h2>
+      <p>Create a directory, create three files, write content, copy, rename, display contents, delete a file and remove the directory.</p>
+      <pre><code>mkdir Linux_Operations
+cd Linux_Operations
+
+touch file1.txt file2.txt file3.txt
+
+echo "This is file one." &gt; file1.txt
+
+cp file1.txt file1_backup.txt
+
+mv file2.txt renamed_file2.txt
+
+cat file1.txt
+cat file1_backup.txt
+
+ls -l
+
+rm file3.txt
+
+cd ..
+rm -r Linux_Operations</code></pre>
+    </section>
+
+    <!-- QUESTION 5 -->
+    <section class="question">
+      <h2 id="q5"><span class="question-number">Question 5.</span> System Resource and Network Monitoring</h2>
+      <p>Display date, calendar, memory, disk space, current directory size, running processes, uptime, IP address, hostname and kernel information.</p>
+      <pre><code>date
+cal
+free -h
+df -h
+du -sh .
+ps aux
+uptime
+ip addr show
+hostname
+uname -a</code></pre>
+      <p>Install the calendar command if missing on Ubuntu:</p>
+      <pre><code>sudo apt update
+sudo apt install ncal -y</code></pre>
+    </section>
+
+    <!-- QUESTION 6 -->
+    <section class="question">
+      <h2 id="q6"><span class="question-number">Question 6.</span> File Permission and Ownership Management</h2>
+      <p>Create Permission_Lab, create program.sh, view default permissions, add execute permission, set 755 and verify ownership and permissions.</p>
+      <pre><code>mkdir Permission_Lab
+cd Permission_Lab
+
+touch program.sh
+
+echo '#!/bin/bash
+echo "Hello Linux"' &gt; program.sh
+
+ls -l program.sh
+stat program.sh
+
+chmod +x program.sh
+chmod 755 program.sh
+
+ls -l program.sh
+stat program.sh
+
+./program.sh</code></pre>
+      <div class="note">
+        755 means owner has read, write and execute permissions. Group and others have read and execute permissions.
+      </div>
+    </section>
+
+    <!-- QUESTION 7 -->
+    <section class="question">
+      <h2 id="q7"><span class="question-number">Question 7.</span> File Ownership and Permission Modification</h2>
+      <p>Create student.txt, write name and roll number, display permissions, set 644, remove write permission, change group ownership to developers and verify.</p>
+      <pre><code>touch student.txt
+
+echo "Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER" &gt; student.txt
+
+ls -l student.txt
+stat student.txt
+
+chmod 644 student.txt
+
+chmod a-w student.txt
+
+getent group developers || sudo groupadd developers
+
+sudo chgrp developers student.txt
+
+ls -l student.txt
+stat student.txt</code></pre>
+      <p>The <code>getent group developers || sudo groupadd developers</code> line creates the developers group only if it does not already exist, so <code>chgrp</code> will not fail.</p>
+      <div class="note">
+        644 means owner has read/write and group/others have read permission. After <code>chmod a-w</code>, nobody has write permission.
+      </div>
+    </section>
+
+    <!-- QUESTION 8 -->
+    <section class="question">
+      <h2 id="q8"><span class="question-number">Question 8.</span> Process Monitoring and Termination</h2>
+      <p>Display running processes, start sleep 300 in background, find its PID, display details, terminate and verify.</p>
+      <pre><code>ps aux
+
+sleep 300 &amp;
+
+PID=$!
+echo $PID
+
+ps -p $PID -f
+
+kill $PID
+
+sleep 1
+ps -p $PID</code></pre>
+      <p><code>$!</code> holds the PID of the last background process, and it is saved in the variable <code>PID</code> so no manual replacement is needed. After <code>kill</code>, the final <code>ps -p</code> shows only the header line, which confirms the process has terminated.</p>
+    </section>
+
+    <!-- QUESTION 9 -->
+    <section class="question">
+      <h2 id="q9"><span class="question-number">Question 9.</span> Process Management Using Process Names</h2>
+      <p>Display shell PID and running processes. Start two background processes, display jobs, find their PIDs using pgrep, terminate using pkill and verify.</p>
+      <pre><code>echo $$
+
+ps aux
+
+sleep 300 &amp;
+sleep 400 &amp;
+
+jobs -l
+
+pgrep -a sleep
+
+pkill -f '^sleep 300$'
+pkill -f '^sleep 400$'
+
+pgrep -a sleep
+jobs -l</code></pre>
+      <div class="note">
+        The final commands verify that the two processes have terminated. Use the exact process patterns to avoid terminating unrelated processes.
+      </div>
+    </section>
+
+    <!-- QUESTION 10 -->
+    <section class="question">
+      <h2 id="q10"><span class="question-number">Question 10.</span> Linux Package Management</h2>
+      <p>Update package information, upgrade packages, search for tree, display package information, install, verify, list installed packages, remove completely and remove unnecessary dependencies.</p>
+      <h3>Ubuntu / Debian</h3>
+      <pre><code>sudo apt update
+sudo apt upgrade -y
+
+apt search tree
+apt show tree
+
+sudo apt install tree -y
+
+tree --version
+
+dpkg -l
+
+sudo apt purge tree -y
+sudo apt autoremove -y</code></pre>
+      <h3>Fedora / RHEL</h3>
+      <pre><code>sudo dnf check-update
+sudo dnf upgrade -y
+
+dnf search tree
+dnf info tree
+
+sudo dnf install tree -y
+
+tree --version
+
+dnf list installed
+
+sudo dnf remove tree -y
+sudo dnf autoremove -y</code></pre>
+    </section>
+
+    <!-- QUESTION 11 -->
+    <section class="question">
+      <h2 id="q11"><span class="question-number">Question 11.</span> Network Connectivity and Interface Configuration</h2>
+      <p>Ping Google using four packets. Display IP address, MAC address, routing information, interface statistics, hostname and network configuration.</p>
+      <pre><code>ping -c 4 google.com
+
+ip addr show
+ip link show
+ip route
+ip -s link
+
+hostname
+hostnamectl
+ip -br address</code></pre>
+    </section>
+
+    <!-- QUESTION 12 -->
+    <section class="question">
+      <h2 id="q12"><span class="question-number">Question 12.</span> Network Connection and Port Monitoring</h2>
+      <p>Display active connections, TCP and UDP connections, listening ports, routing table and detailed socket information using ss and netstat.</p>
+      <h3>Using ss</h3>
+      <pre><code>ss -tunap
+ss -t
+ss -u
+ss -l
+ss -tuln
+sudo ss -tulnp
+ss -s
+ip route</code></pre>
+      <h3>Using netstat</h3>
+      <pre><code>sudo netstat -tulnp
+netstat -ant
+netstat -anu
+netstat -rn</code></pre>
+      <p>Install netstat if unavailable on Ubuntu:</p>
+      <pre><code>sudo apt install net-tools -y</code></pre>
+    </section>
+
+    <!-- QUESTION 13 -->
+    <section class="question">
+      <h2 id="q13"><span class="question-number">Question 13.</span> DNS Lookup and Domain Information</h2>
+      <p>Perform DNS lookups for google.com and gmail.com using nslookup, dig and host. Retrieve IP addresses, MX and NS records, reverse lookup for 8.8.8.8 and verify resolution using a specific DNS server.</p>
+      <h3>Basic DNS lookup</h3>
+      <pre><code>nslookup google.com
+nslookup gmail.com
+
+dig google.com
+dig gmail.com
+
+host google.com
+host gmail.com</code></pre>
+      <h3>Retrieve IP addresses</h3>
+      <pre><code>dig google.com A
+host -t A google.com</code></pre>
+      <h3>Retrieve MX records</h3>
+      <pre><code>dig google.com MX
+dig gmail.com MX
+
+nslookup -type=MX gmail.com
+host -t MX gmail.com</code></pre>
+      <h3>Retrieve NS records</h3>
+      <pre><code>dig google.com NS
+dig gmail.com NS
+
+nslookup -type=NS gmail.com
+host -t NS gmail.com</code></pre>
+      <h3>Reverse DNS lookup</h3>
+      <pre><code>dig -x 8.8.8.8
+nslookup 8.8.8.8
+host 8.8.8.8</code></pre>
+      <h3>Use a specific DNS server</h3>
+      <pre><code>nslookup google.com 8.8.8.8
+dig @8.8.8.8 google.com
+host google.com 8.8.8.8</code></pre>
+    </section>
+
+    <!-- QUESTION 14 -->
+    <section class="question">
+      <h2 id="q14"><span class="question-number">Question 14.</span> Network Path Analysis and Connectivity Testing</h2>
+      <p>Send four packets to Google, display IP and routing information, and trace the network path using traceroute and tracepath.</p>
+      <pre><code>ping -c 4 google.com
+
+ip addr show
+ip route
+
+traceroute google.com
+tracepath google.com</code></pre>
+      <p>Install missing tools on Ubuntu:</p>
+      <pre><code>sudo apt update
+sudo apt install traceroute iputils-tracepath -y</code></pre>
+    </section>
+
+    <!-- QUESTION 15 -->
+    <section class="question">
+      <h2 id="q15"><span class="question-number">Question 15.</span> SSH Configuration and Secure File Transfer</h2>
+      <p>Install OpenSSH server, verify status, start and enable service, display IP, check port 22, connect to localhost, transfer a file using scp and terminate the session.</p>
+      <h3>Ubuntu / Debian</h3>
+      <pre><code>sudo apt update
+sudo apt install openssh-server openssh-client -y
+
+sudo systemctl status ssh --no-pager
+sudo systemctl start ssh
+sudo systemctl enable ssh
+
+hostname -I
+
+sudo ss -tulnp | grep ':22'
+
+ssh localhost
+
+exit</code></pre>
+      <h3>Fedora / RHEL</h3>
+      <pre><code>sudo dnf install openssh-server openssh-clients -y
+
+sudo systemctl status sshd --no-pager
+sudo systemctl start sshd
+sudo systemctl enable sshd
+
+sudo ss -tulnp | grep ':22'</code></pre>
+      <h3>Transfer a file using SCP</h3>
+      <p>Create a test file and copy it to the local machine over SSH (works without a second computer):</p>
+      <pre><code>echo "SCP test file" &gt; file.txt
+
+scp file.txt $USER@localhost:~/file_copy.txt
+
+ls -l ~/file_copy.txt</code></pre>
+      <p>To copy to a different computer instead:</p>
+      <pre><code>scp file.txt username@REMOTE_IP:/home/username/</code></pre>
+      <div class="note">
+        Replace username and REMOTE_IP with the destination system's details. The remote system must have SSH running and allow the SSH port through its firewall. Use <code>exit</code> to terminate the SSH session.
+      </div>
+    </section>
+
+    <!-- QUESTION 16 -->
+    <section class="question">
+      <h2 id="q16"><span class="question-number">Question 16.</span> Git Installation, Configuration and Local Repository Creation</h2>
+      <p>Install Git, configure global username and email, create StudentProject, initialise it, create README.md, add, commit and display status and history.</p>
+      <pre><code>sudo apt update
+sudo apt install git -y
+
+git --version
+
+git config --global user.name "YOUR NAME"
+git config --global user.email "YOUR_EMAIL@example.com"
+
+mkdir StudentProject
+cd StudentProject
+
+git init
+
+echo "# StudentProject
+Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER
+Project: Foundations of Cloud Computing" &gt; README.md
+
+git add README.md
+
+git commit -m "Initial commit"
+
+git status
+git log --oneline</code></pre>
+    </section>
+
+    <!-- QUESTION 17 -->
+    <section class="question">
+      <h2 id="q17"><span class="question-number">Question 17.</span> Connecting Local Repository to GitHub and Push Operations</h2>
+      <p>Create CollegeProject locally, initialise Git, create README, commit, create a matching GitHub repository, connect the HTTPS remote, rename branch to main and push.</p>
+      <h3>Step 1: Create a GitHub repository</h3>
+      <ol>
+        <li>Open <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a> and sign in.</li>
+        <li>Click the plus (+) icon in the top-right corner.</li>
+        <li>Select New repository.</li>
+        <li>Enter repository name: CollegeProject.</li>
+        <li>Choose Public or Private.</li>
+        <li>Click Create repository.</li>
+        <li>Copy its HTTPS URL.</li>
+      </ol>
+      <h3>Step 2: Create the local repository</h3>
+      <pre><code>mkdir CollegeProject
+cd CollegeProject
+
+git init
+
+echo "# CollegeProject
+Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER
+Project: College Project" &gt; README.md
+
+git add README.md
+
+git commit -m "Initial commit"
+
+git branch -M main</code></pre>
+      <h3>Step 3: Connect and push</h3>
+      <pre><code>git remote add origin https://github.com/YOUR_USERNAME/CollegeProject.git
+
+git remote -v
+
+git push -u origin main</code></pre>
+      <div class="note">
+        Replace YOUR_USERNAME with your GitHub username. Authenticate using GitHub's supported browser sign-in or a personal access token. Never share your token or password.
+      </div>
+    </section>
+
+    <!-- QUESTION 18 -->
+    <section class="question">
+      <h2 id="q18"><span class="question-number">Question 18.</span> Branch Creation, File Management and Commit Operations</h2>
+      <p>Navigate to an existing repository, create development branch, switch to it, create project.txt, add, commit and display branches and history.</p>
+      <pre><code>cd /path/to/existing/repository
+
+git status
+
+git branch development
+
+git switch development
+
+echo "This is my development project." &gt; project.txt
+
+git add project.txt
+
+git commit -m "Add project file"
+
+git branch
+
+git log --oneline --all</code></pre>
+      <p>Alternatively, create and switch to the branch in one command:</p>
+      <pre><code>git switch -c development</code></pre>
+    </section>
+
+    <!-- QUESTION 19 -->
+    <section class="question">
+      <h2 id="q19"><span class="question-number">Question 19.</span> Branch Merging, Pushing and Pulling Changes</h2>
+      <p>Switch to main, merge development, push updated main, pull latest changes, display history and delete development branch.</p>
+      <pre><code>cd /path/to/existing/repository
+
+git status
+
+git switch main
+
+git pull origin main
+
+git merge development
+
+git push origin main
+
+git pull origin main
+
+git log --oneline --graph --all
+
+git branch -d development</code></pre>
+      <p>To delete the remote development branch too, if required:</p>
+      <pre><code>git push origin --delete development</code></pre>
+      <div class="note">
+        If your repository uses master instead of main, use master. If a merge conflict occurs, edit the conflicting files, stage the resolved files using <code>git add</code>, and complete the merge.
+      </div>
+    </section>
+
+    <!-- QUESTION 20 -->
+    <section class="question">
+      <h2 id="q20"><span class="question-number">Question 20.</span> Cloning and Managing a GitHub Repository</h2>
+      <p>Clone a public repository, inspect files/status/remote/history, create feature branch, add feature.txt, commit, merge into main and display final status.</p>
+      <pre><code>git clone https://github.com/OWNER/REPOSITORY.git
+
+cd REPOSITORY
+
+ls -la
+
+git status
+
+git remote -v
+
+git log --oneline
+
+git switch -c feature
+
+echo "This is my feature file." &gt; feature.txt
+
+git add feature.txt
+
+git commit -m "Add feature file"
+
+git switch main
+
+git pull origin main
+
+git merge feature
+
+git status
+
+git log --oneline --graph --all</code></pre>
+      <div class="note">
+        Replace OWNER and REPOSITORY with a real public GitHub repository. If its default branch is master, use master instead of main.
+      </div>
+    </section>
+
+    <!-- QUESTION 21 -->
+    <section class="question">
+      <h2 id="q21"><span class="question-number">Question 21.</span> AWS EC2 - AI Department Information Website</h2>
+      <p>Launch an EC2 instance, connect through SSH, install Apache/Nginx and deploy an AI Department static webpage.</p>
+      <h3>Step 1: Launch EC2 instance</h3>
+      <ol>
+        <li>Open <a href="https://console.aws.amazon.com/" target="_blank" rel="noopener noreferrer">AWS Management Console</a>.</li>
+        <li>Search for EC2 and open EC2 Dashboard.</li>
+        <li>Click Instances → Launch instances.</li>
+        <li>Name: AI-Department-Web.</li>
+        <li>Select Amazon Linux 2023 AMI.</li>
+        <li>Choose an eligible small instance type such as t2.micro or t3.micro, depending on Region and account eligibility.</li>
+        <li>Create a key pair named ai-dept-key and download the PEM file.</li>
+        <li>Under Network settings, create a security group.</li>
+        <li>Allow SSH TCP port 22 from My IP.</li>
+        <li>Allow HTTP TCP port 80 from Anywhere IPv4 (0.0.0.0/0).</li>
+        <li>Keep public IPv4 enabled.</li>
+        <li>Click Launch instance.</li>
+        <li>Wait until the instance is Running and status checks pass.</li>
+        <li>Copy its Public IPv4 address.</li>
+      </ol>
+      <h3>Step 2: Connect through SSH</h3>
+      <p>Open the terminal in the folder containing your PEM key.</p>
+      <pre><code>chmod 400 ai-dept-key.pem
+
+ssh -i ai-dept-key.pem ec2-user@PUBLIC_IPV4</code></pre>
+      <p>Replace PUBLIC_IPV4 with your instance's public IPv4 address. For Ubuntu AMI, use ubuntu instead of ec2-user.</p>
+      <h3>Step 3: Install Apache</h3>
+      <pre><code>sudo dnf update -y
+
+sudo dnf install httpd -y
+
+sudo systemctl enable --now httpd
+
+sudo systemctl status httpd</code></pre>
+      <h3>Step 4: Create AI Department webpage</h3>
+      <pre><code>sudo tee /var/www/html/index.html &lt;&lt;'EOF'
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;AI Department Information&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Welcome to AI Department&lt;/h1&gt;
+    &lt;p&gt;Artificial Intelligence Department Information&lt;/p&gt;
+
+    &lt;h2&gt;Our Programs&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Artificial Intelligence&lt;/li&gt;
+        &lt;li&gt;Machine Learning&lt;/li&gt;
+        &lt;li&gt;Data Science&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;We promote innovation, research and practical learning.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+EOF</code></pre>
+      <h3>Step 5: Verify the website</h3>
+      <pre><code>curl http://localhost
+
+sudo systemctl status httpd</code></pre>
+      <p>Open the browser and enter:</p>
+      <pre><code>http://PUBLIC_IPV4</code></pre>
+      <div class="note">
+        For Ubuntu AMI, install Apache using <code>sudo apt update</code>, <code>sudo apt install apache2 -y</code> and <code>sudo systemctl enable --now apache2</code>. The web root is /var/www/html.
+      </div>
+      <h3>Step 6: Terminate the instance</h3>
+      <p>EC2 → Instances → Select your instance → Instance state → Terminate instance. Check for separately retained EBS volumes and Elastic IPs.</p>
+    </section>
+
+    <!-- QUESTION 22 -->
+    <section class="question">
+      <h2 id="q22"><span class="question-number">Question 22.</span> AWS S3 - AI Department Static Website</h2>
+      <p>Create an S3 bucket, upload static website files, configure permissions and enable static website hosting.</p>
+      <h3>Step 1: Create S3 bucket</h3>
+      <ol>
+        <li>Open AWS Console.</li>
+        <li>Search S3.</li>
+        <li>Click Buckets → Create bucket.</li>
+        <li>Enter a globally unique bucket name, for example ai-dept-site-unique-12345.</li>
+        <li>Select your Region.</li>
+        <li>For direct public S3 website hosting in this lab, clear Block all public access and acknowledge the warning.</li>
+        <li>Click Create bucket.</li>
+      </ol>
+      <h3>Step 2: Create index.html</h3>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;AI Department&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;AI Department Information&lt;/h1&gt;
+    &lt;p&gt;Welcome to the Artificial Intelligence Department.&lt;/p&gt;
+    &lt;h2&gt;Our Focus Areas&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Artificial Intelligence&lt;/li&gt;
+        &lt;li&gt;Machine Learning&lt;/li&gt;
+        &lt;li&gt;Data Science&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <p>Save the file as index.html.</p>
+      <h3>Step 3: Upload the file</h3>
+      <ol>
+        <li>Open your bucket.</li>
+        <li>Click Objects.</li>
+        <li>Click Upload → Add files.</li>
+        <li>Select index.html.</li>
+        <li>Click Upload.</li>
+      </ol>
+      <h3>Step 4: Configure bucket policy</h3>
+      <p>Open Permissions → Bucket policy → Edit. Paste this policy after replacing YOUR_BUCKET_NAME:</p>
+      <pre><code>{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Sid": "PublicRead",
+    "Effect": "Allow",
+    "Principal": "*",
+    "Action": "s3:GetObject",
+    "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME/*"
+  }]
+}</code></pre>
+      <p>Click Save changes. Account-level Block Public Access settings can also prevent public access.</p>
+      <h3>Step 5: Enable static website hosting</h3>
+      <ol>
+        <li>Open the bucket.</li>
+        <li>Click Properties.</li>
+        <li>Find Static website hosting.</li>
+        <li>Click Edit.</li>
+        <li>Select Enable.</li>
+        <li>Select Host a static website.</li>
+        <li>Enter index.html as the Index document.</li>
+        <li>Click Save changes.</li>
+        <li>Copy the Bucket website endpoint.</li>
+      </ol>
+      <h3>Step 6: Verify</h3>
+      <p>Open the website endpoint in your browser.</p>
+      <div class="warning">
+        Direct S3 website hosting uses HTTP. Public-read bucket policies are suitable only for a non-sensitive lab demonstration. For production, keep S3 private and use CloudFront with Origin Access Control. Delete uploaded objects and the bucket when finished.
+      </div>
+    </section>
+
+    <!-- QUESTION 23 -->
+    <section class="question">
+      <h2 id="q23"><span class="question-number">Question 23.</span> AWS IAM - AI Department Users, Groups, Roles and Policies</h2>
+      <p>Create IAM users, groups, roles and policies for employees working in the AI Department.</p>
+      <h3>Step 1: Open IAM</h3>
+      <p>AWS Console → Search IAM → Open Identity and Access Management.</p>
+      <h3>Step 2: Create an IAM policy</h3>
+      <ol>
+        <li>Click Policies.</li>
+        <li>Click Create policy.</li>
+        <li>Select JSON.</li>
+        <li>Paste the following example read-only S3 policy.</li>
+        <li>Replace the bucket name with your actual bucket.</li>
+      </ol>
+      <pre><code>{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::ai-dept-lab-bucket"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::ai-dept-lab-bucket/*"
+    }
+  ]
+}</code></pre>
+      <p>Click Next → Name: AI-Department-S3-ReadOnly → Create policy.</p>
+      <h3>Step 3: Create IAM group</h3>
+      <ol>
+        <li>Click User groups.</li>
+        <li>Click Create group.</li>
+        <li>Enter AI-Department-Students.</li>
+        <li>Select the AI-Department-S3-ReadOnly policy.</li>
+        <li>Click Create group.</li>
+      </ol>
+      <h3>Step 4: Create IAM user</h3>
+      <ol>
+        <li>Click Users → Create user.</li>
+        <li>Enter username ai-student-01.</li>
+        <li>Add the user to AI-Department-Students.</li>
+        <li>Complete the creation process.</li>
+        <li>Enable MFA.</li>
+      </ol>
+      <h3>Step 5: Create IAM role for EC2</h3>
+      <ol>
+        <li>Click Roles → Create role.</li>
+        <li>Select AWS service as trusted entity type.</li>
+        <li>Select EC2 as the use case.</li>
+        <li>Click Next.</li>
+        <li>Attach the AI-Department-S3-ReadOnly policy (only the permissions the instance needs).</li>
+        <li>Enter role name AI-Department-EC2-Role.</li>
+        <li>Click Create role.</li>
+      </ol>
+      <h3>Step 6: Attach role to EC2</h3>
+      <p>EC2 → Instances → Select instance → Actions → Security → Modify IAM role → Select AI-Department-EC2-Role → Update IAM role.</p>
+      <h3>Step 7: Verify</h3>
+      <p>Open IAM → Users, User groups, Roles and Policies. Check that all resources and permissions are correctly configured.</p>
+      <div class="note">
+        Use least-privilege permissions. Do not give ordinary students AdministratorAccess. For workforce access, IAM Identity Center or federation is preferable where available. Never share credentials or access keys.
+      </div>
+    </section>
+
+    <!-- QUESTION 24 -->
+    <section class="question">
+      <h2 id="q24"><span class="question-number">Question 24.</span> AWS CloudWatch, Billing, Cost Estimation and Shared Responsibility</h2>
+      <h3>Part A: Monitor EC2 using CloudWatch</h3>
+      <ol>
+        <li>Open AWS Console → EC2.</li>
+        <li>Click Instances.</li>
+        <li>Select your running instance.</li>
+        <li>Open the Monitoring tab.</li>
+        <li>View CPU utilisation, network traffic and other available metrics.</li>
+      </ol>
+      <p>For more metrics: CloudWatch → Metrics → All metrics → EC2 → Per-Instance Metrics → Select your instance.</p>
+      <h3>Part B: Create CloudWatch alarm</h3>
+      <ol>
+        <li>Open CloudWatch.</li>
+        <li>Click Alarms → All alarms.</li>
+        <li>Click Create alarm.</li>
+        <li>Click Select metric.</li>
+        <li>Choose EC2 → Per-Instance Metrics → CPUUtilization.</li>
+        <li>Select your EC2 instance.</li>
+        <li>Set threshold, for example CPU greater than 70%.</li>
+        <li>Configure evaluation periods.</li>
+        <li>Optionally configure an SNS notification.</li>
+        <li>Give the alarm a name such as EC2-High-CPU.</li>
+        <li>Click Create alarm.</li>
+      </ol>
+      <h3>Part C: AWS Billing and Cost Estimation</h3>
+      <ol>
+        <li>Open Billing and Cost Management in AWS Console.</li>
+        <li>Open Bills to view current and previous charges.</li>
+        <li>Open Cost Explorer to analyse spending by service and Region.</li>
+        <li>Open AWS Pricing Calculator at calculator.aws.</li>
+        <li>Select services such as EC2, EBS and S3.</li>
+        <li>Enter estimated usage and calculate expected cost.</li>
+      </ol>
+      <h3>Part D: Create a cost budget</h3>
+      <ol>
+        <li>Billing and Cost Management → Budgets.</li>
+        <li>Click Create budget.</li>
+        <li>Select Cost budget.</li>
+        <li>Enter the monthly budget amount.</li>
+        <li>Configure actual and forecasted spending alerts, such as 80% and 100%.</li>
+        <li>Click Create budget.</li>
+      </ol>
+      <h3>Part E: Cost Control</h3>
+      <ul>
+        <li>Stop or terminate unused EC2 instances.</li>
+        <li>Delete unused EBS volumes and snapshots.</li>
+        <li>Delete unused Elastic IP addresses.</li>
+        <li>Choose the correct instance size.</li>
+        <li>Monitor S3 storage and data transfer.</li>
+        <li>Review Cost Explorer regularly.</li>
+        <li>Set billing budgets and alerts.</li>
+      </ul>
+      <h3>Part F: Shared Responsibility Model</h3>
+      <p><strong>AWS responsibility - Security OF the cloud:</strong></p>
+      <ul>
+        <li>Physical data centres.</li>
+        <li>Hardware and servers.</li>
+        <li>Networking infrastructure.</li>
+        <li>Virtualisation infrastructure.</li>
+      </ul>
+      <p><strong>Customer responsibility - Security IN the cloud:</strong></p>
+      <ul>
+        <li>Data and application security.</li>
+        <li>IAM users, roles and permissions.</li>
+        <li>Password and MFA management.</li>
+        <li>Security group configuration.</li>
+        <li>Guest operating system updates on EC2.</li>
+        <li>Application software and data backups.</li>
+      </ul>
+    </section>
+
+    <!-- QUESTION 25 -->
+    <section class="question">
+      <h2 id="q25"><span class="question-number">Question 25.</span> AWS EC2 - Campus Sport Events Website</h2>
+      <p>Launch an EC2 instance, connect through SSH, install Apache and deploy a Campus Sport Events webpage.</p>
+      <h3>Step 1: Launch EC2</h3>
+      <ol>
+        <li>AWS Console → EC2 → Instances → Launch instances.</li>
+        <li>Name: Campus-Sports-Web.</li>
+        <li>Select Amazon Linux 2023.</li>
+        <li>Choose an eligible small instance type.</li>
+        <li>Create and download a PEM key pair named campus-sports-key.</li>
+        <li>Allow SSH port 22 from My IP.</li>
+        <li>Allow HTTP port 80 from Anywhere IPv4.</li>
+        <li>Launch instance and wait for Running and successful status checks.</li>
+        <li>Copy Public IPv4 address.</li>
+      </ol>
+      <h3>Step 2: Connect through SSH</h3>
+      <pre><code>chmod 400 campus-sports-key.pem
+
+ssh -i campus-sports-key.pem ec2-user@PUBLIC_IPV4</code></pre>
+      <h3>Step 3: Install Apache</h3>
+      <pre><code>sudo dnf update -y
+
+sudo dnf install httpd -y
+
+sudo systemctl enable --now httpd
+
+sudo systemctl status httpd</code></pre>
+      <h3>Step 4: Create Campus Sport Events webpage</h3>
+      <pre><code>sudo tee /var/www/html/index.html &lt;&lt;'EOF'
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Campus Sport Events&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Campus Sport Events Information&lt;/h1&gt;
+    &lt;p&gt;Welcome to Campus Sports Department.&lt;/p&gt;
+
+    &lt;h2&gt;Upcoming Events&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Cricket Tournament&lt;/li&gt;
+        &lt;li&gt;Football Championship&lt;/li&gt;
+        &lt;li&gt;Basketball Competition&lt;/li&gt;
+        &lt;li&gt;Athletics Meet&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;Contact the Sports Committee for registration.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+EOF</code></pre>
+      <h3>Step 5: Verify</h3>
+      <pre><code>curl http://localhost
+sudo systemctl status httpd</code></pre>
+      <p>Open this address in the browser:</p>
+      <pre><code>http://PUBLIC_IPV4</code></pre>
+      <h3>Step 6: Terminate</h3>
+      <p>EC2 → Instances → Select instance → Instance state → Terminate instance. Check separately retained resources for charges.</p>
+    </section>
+
+    <!-- QUESTION 26 -->
+    <section class="question">
+      <h2 id="q26"><span class="question-number">Question 26.</span> AWS S3 - Campus Sport Events Static Website</h2>
+      <p>Create an S3 bucket, upload website files, configure public permissions for the lab and enable static website hosting.</p>
+      <h3>Step 1: Create bucket</h3>
+      <ol>
+        <li>AWS Console → S3 → Buckets → Create bucket.</li>
+        <li>Enter a unique bucket name, for example campus-sports-site-unique-12345.</li>
+        <li>Select a Region.</li>
+        <li>For direct public website hosting in this lab, disable Block all public access and acknowledge the warning.</li>
+        <li>Click Create bucket.</li>
+      </ol>
+      <h3>Step 2: Create index.html</h3>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Campus Sport Events&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Campus Sport Events Information&lt;/h1&gt;
+    &lt;p&gt;Welcome to Campus Sports Department.&lt;/p&gt;
+
+    &lt;h2&gt;Upcoming Events&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Cricket Tournament&lt;/li&gt;
+        &lt;li&gt;Football Championship&lt;/li&gt;
+        &lt;li&gt;Basketball Competition&lt;/li&gt;
+        &lt;li&gt;Athletics Meet&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;Contact the Sports Committee.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <h3>Step 3: Upload file</h3>
+      <p>Bucket → Objects → Upload → Add files → Select index.html → Upload.</p>
+      <h3>Step 4: Configure bucket policy</h3>
+      <p>Permissions → Bucket policy → Edit. Replace the bucket name in this policy:</p>
+      <pre><code>{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Sid": "PublicRead",
+    "Effect": "Allow",
+    "Principal": "*",
+    "Action": "s3:GetObject",
+    "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME/*"
+  }]
+}</code></pre>
+      <p>Save changes. Account-level Block Public Access can also override the bucket policy.</p>
+      <h3>Step 5: Enable static website hosting</h3>
+      <ol>
+        <li>Open bucket → Properties.</li>
+        <li>Find Static website hosting → Edit.</li>
+        <li>Enable website hosting.</li>
+        <li>Enter index.html as Index document.</li>
+        <li>Click Save changes.</li>
+        <li>Copy the Bucket website endpoint.</li>
+        <li>Open the endpoint in a browser.</li>
+      </ol>
+      <div class="warning">
+        Direct S3 website endpoints use HTTP. Keep sensitive data out of public buckets. For production, use private S3 with CloudFront and Origin Access Control.
+      </div>
+    </section>
+
+    <!-- QUESTION 27 -->
+    <section class="question">
+      <h2 id="q27"><span class="question-number">Question 27.</span> AWS IAM - Campus Sport Events Team Members</h2>
+      <p>Create IAM users, groups, roles and policies for Campus Sport Events team members.</p>
+      <h3>Step 1: Open IAM</h3>
+      <p>AWS Console → Search IAM → Open IAM Dashboard.</p>
+      <h3>Step 2: Create policy</h3>
+      <p>Policies → Create policy → JSON. Use the read-only S3 policy below, changing the bucket ARN to your Campus Sports bucket.</p>
+      <pre><code>{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::campus-sports-bucket"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::campus-sports-bucket/*"
+    }
+  ]
+}</code></pre>
+      <p>Name the policy Campus-Sports-S3-ReadOnly and create it.</p>
+      <h3>Step 3: Create group</h3>
+      <ol>
+        <li>IAM → User groups → Create group.</li>
+        <li>Group name: Campus-Sports-Team.</li>
+        <li>Attach Campus-Sports-S3-ReadOnly policy.</li>
+        <li>Click Create group.</li>
+      </ol>
+      <h3>Step 4: Create users</h3>
+      <ol>
+        <li>IAM → Users → Create user.</li>
+        <li>Create user sports-coordinator.</li>
+        <li>Create another user event-volunteer-01.</li>
+        <li>Add both users to Campus-Sports-Team.</li>
+        <li>Complete creation and enable MFA.</li>
+      </ol>
+      <h3>Step 5: Create EC2 role</h3>
+      <ol>
+        <li>IAM → Roles → Create role.</li>
+        <li>Select AWS service.</li>
+        <li>Select EC2.</li>
+        <li>Attach the Campus-Sports-S3-ReadOnly policy.</li>
+        <li>Role name: Campus-Sports-EC2-Role.</li>
+        <li>Click Create role.</li>
+      </ol>
+      <h3>Step 6: Attach role to EC2</h3>
+      <p>EC2 → Instances → Select instance → Actions → Security → Modify IAM role → Choose Campus-Sports-EC2-Role → Update IAM role.</p>
+      <h3>Step 7: Verify</h3>
+      <p>IAM → Users, User groups, Roles and Policies. Verify that all resources and their permissions are configured correctly.</p>
+      <div class="note">
+        Follow least privilege. Avoid AdministratorAccess for normal team members and do not share credentials.
+      </div>
+    </section>
+
+    <!-- QUESTION 28 -->
+    <section class="question">
+      <h2 id="q28"><span class="question-number">Question 28.</span> AWS CloudWatch, Billing, Cost Estimation and Shared Responsibility - Campus Sports</h2>
+      <h3>Part A: Monitor EC2</h3>
+      <ol>
+        <li>AWS Console → EC2 → Instances.</li>
+        <li>Select Campus-Sports-Web.</li>
+        <li>Open Monitoring tab.</li>
+        <li>View CPU utilisation, network traffic and other metrics.</li>
+        <li>For detailed metrics, open CloudWatch → Metrics → EC2 → Per-Instance Metrics.</li>
+      </ol>
+      <h3>Part B: Create CloudWatch alarm</h3>
+      <ol>
+        <li>CloudWatch → Alarms → All alarms.</li>
+        <li>Click Create alarm.</li>
+        <li>Select metric → EC2 → Per-Instance Metrics.</li>
+        <li>Select CPUUtilization for the Campus Sports instance.</li>
+        <li>Set threshold greater than 70%.</li>
+        <li>Configure evaluation periods and optional SNS notifications.</li>
+        <li>Enter name Campus-Sports-High-CPU.</li>
+        <li>Click Create alarm.</li>
+      </ol>
+      <h3>Part C: Billing and cost estimation</h3>
+      <ol>
+        <li>Open Billing and Cost Management.</li>
+        <li>Open Bills to view service-wise charges.</li>
+        <li>Open Cost Explorer to analyse service and Region spending.</li>
+        <li>Open AWS Pricing Calculator.</li>
+        <li>Estimate EC2, EBS, S3 and data-transfer costs.</li>
+      </ol>
+      <h3>Part D: Create budget</h3>
+      <ol>
+        <li>Billing → Budgets → Create budget.</li>
+        <li>Select Cost budget.</li>
+        <li>Enter monthly budget amount.</li>
+        <li>Set actual and forecast alerts, such as 80% and 100%.</li>
+        <li>Click Create budget.</li>
+      </ol>
+      <h3>Part E: Cost control</h3>
+      <ul>
+        <li>Terminate unused EC2 instances.</li>
+        <li>Remove unused EBS volumes and snapshots.</li>
+        <li>Release unused Elastic IP addresses.</li>
+        <li>Choose suitable instance sizes.</li>
+        <li>Monitor S3 and data-transfer usage.</li>
+        <li>Review AWS bills regularly.</li>
+        <li>Configure cost alerts and budgets.</li>
+      </ul>
+      <h3>Part F: Shared Responsibility Model</h3>
+      <p><strong>AWS responsibility - Security OF the cloud:</strong></p>
+      <ul>
+        <li>Physical data centres.</li>
+        <li>Hardware and servers.</li>
+        <li>Network infrastructure.</li>
+        <li>Virtualisation infrastructure.</li>
+      </ul>
+      <p><strong>Customer responsibility - Security IN the cloud:</strong></p>
+      <ul>
+        <li>Data and application security.</li>
+        <li>IAM users, roles and permissions.</li>
+        <li>Password and MFA management.</li>
+        <li>Security groups and network access configuration.</li>
+        <li>Guest OS updates on EC2.</li>
+        <li>Application software and backups.</li>
+      </ul>
+    </section>
+
+    <section class="run-guide">
+      <h2>Final Lab Exam Checklist</h2>
+      <ul>
+        <li>Verify all required Linux files and directories.</li>
+        <li>Verify permissions and ownership using ls -l and stat.</li>
+        <li>Verify process termination.</li>
+        <li>Check network, DNS and SSH commands.</li>
+        <li>Verify Git status, commits, branches and remote URL.</li>
+        <li>Verify EC2 instance status, Apache service and webpage.</li>
+        <li>Verify S3 upload, permissions and website endpoint.</li>
+        <li>Verify IAM users, groups, roles and policies.</li>
+        <li>Verify CloudWatch metrics, alarms and budget settings.</li>
+      </ul>
+    </section>
+
+    <section class="run-guide">
+      <h2>Official AWS References</h2>
+      <ul>
+        <li><a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html" target="_blank" rel="noopener noreferrer">EC2 Getting Started</a></li>
+        <li><a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html" target="_blank" rel="noopener noreferrer">Connect to Linux EC2</a></li>
+        <li><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/EnableWebsiteHosting.html" target="_blank" rel="noopener noreferrer">S3 Static Website Hosting</a></li>
+        <li><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/" target="_blank" rel="noopener noreferrer">AWS IAM Documentation</a></li>
+        <li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/" target="_blank" rel="noopener noreferrer">CloudWatch Documentation</a></li>
+        <li><a href="https://docs.aws.amazon.com/cost-management/latest/userguide/" target="_blank" rel="noopener noreferrer">AWS Billing Documentation</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    FCC Lab ESE | Foundations of Cloud Computing Lab Exam Preparation
+  </footer>
+
+</body>
+</html>

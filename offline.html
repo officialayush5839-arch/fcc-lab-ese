@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1765B1">
+  <title>Offline | FCC Lab ESE</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Roboto", "Helvetica Neue", sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      line-height: 1.6;
+    }
+    .offline-card {
+      max-width: 440px;
+      width: 100%;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 28px;
+      background-color: #F8FAFC;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: #EFF6FF;
+      color: #1765B1;
+      border: 1px solid #BFDBFE;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      color: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 0 20px;
+      font-size: 15px;
+      color: #475569;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #1765B1;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background-color: #125291;
+    }
+  </style>
+</head>
+<body>
+  <main class="offline-card">
+    <span class="badge">Offline</span>
+    <h1>You are currently offline</h1>
+    <p>
+      FCC Lab ESE has not been cached on this device yet. Reconnect to the internet once to load all 28 lab exam questions for offline access.
+    </p>
+    <button class="btn" type="button" onclick="window.location.reload()">Try Again</button>
+  </main>
+</body>
+</html>
